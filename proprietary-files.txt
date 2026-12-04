@@ -1077,7 +1077,6 @@ vendor/firmware/a615_zap.b02
 vendor/firmware/a615_zap.elf
 vendor/firmware/a615_zap.mdt
 vendor/firmware/a619_gmu.bin
-vendor/firmware/a630_sqe.fw
 
 # IPA firmware
 vendor/etc/init/ipa_fws.rc
@@ -1133,4 +1132,9 @@ vendor/firmware/vpu20_4v_unsigned.mbn
 # WiFi
 odm/etc/wifi/bdwlan.bin
 odm/etc/wifi/regdb.bin
-odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
+
+# WiFi - from CPH2621_16.0.5.1301(EX01)
+odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini|1fb823b8e01c5692d8ac1508cb755376ccc93a05|bc0491b26c2e90914b2e10522cb195ae63c56b34
+
+# Graphics firmware - from CPH2621_16.0.5.1301(EX01)
+vendor/firmware/a630_sqe.fw|5919ff03d5478a858a85c2c882a85b4ceea3558c
