@@ -1069,6 +1069,9 @@ odm/vendor/firmware/goodixfp.b06
 odm/vendor/firmware/goodixfp.b07
 odm/vendor/firmware/goodixfp.mdt
 
+# Keymaster
+vendor/etc/permissions/android.hardware.hardware_keystore.xml
+
 # Camera (gralloc through the AIDL allocator) - from CPH2621_16.0.5.1301(EX01)
 vendor/lib64/libcamximageformatutils.so|bfef9c90b9de95ee6808dc2c6f81ed53609a9ff1|5652829c0146e3cc724e6e02b602012c4f459b81
 
