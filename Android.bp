@@ -1,2 +1,9 @@
 soong_namespace {
 }
+
+cc_library_shared {
+    name: "libshim_arcsoft_llhdr",
+    srcs: ["shim/arcsoft_llhdr_pad.c"],
+    compile_multilib: "64",
+    device_specific: true,
+}

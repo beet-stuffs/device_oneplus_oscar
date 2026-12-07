@@ -25,6 +25,7 @@ from extract_utils.utils import (
 )
 
 namespace_imports = [
+    'device/oneplus/oscar',
     'hardware/oplus',
     'vendor/oneplus/sm6375-common',
     'hardware/qcom-caf/sm8350',
@@ -85,6 +86,8 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('rpcmem_alloc')
         .clear_symbol_version('rpcmem_free')
         .clear_symbol_version('rpcmem_to_fd'),
+    'odm/lib64/libarcsoft_low_light_hdr_for_neon.so': blob_fixup()
+        .add_needed('libshim_arcsoft_llhdr.so'),
     'odm/lib64/libAlgoProcess.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V1-ndk_platform.so', 'android.hardware.graphics.common-V7-ndk.so'),
     'odm/lib64/libOGLManager.so': blob_fixup()
