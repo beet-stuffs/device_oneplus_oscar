@@ -27,7 +27,8 @@ from extract_utils.utils import (
 namespace_imports = [
     'hardware/oplus',
     'vendor/oneplus/sm6375-common',
-    'vendor/qcom/opensource/display',
+    'hardware/qcom-caf/sm8350',
+    'vendor/qcom/opensource/commonsys-intf/display',
 ]
 
 
@@ -91,6 +92,9 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('AHardwareBuffer_lock')
         .clear_symbol_version('AHardwareBuffer_release')
         .clear_symbol_version('AHardwareBuffer_unlock'),
+    # Keep oscar's modulated DTIM standby settings, which the CE4 Lite file lacks
+    'odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini': blob_fixup()
+        .regex_replace(r'\nEND\n', r'\ngMaxLIModulatedDTIM=6\nenable_mod_dtim_on_system_suspend=1\nEND\n'),
     'vendor/etc/libnfc-nxp.conf': blob_fixup()
         .regex_replace('(NXPLOG_.*_LOGLEVEL)=0x03', '\\1=0x02')
         .regex_replace('NFC_DEBUG_ENABLED=1', 'NFC_DEBUG_ENABLED=0'),

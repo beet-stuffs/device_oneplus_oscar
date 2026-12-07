@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus Nord CE 2 Lite 5G (CPH2381_14.0.0.930(EX01)).
+## are from OnePlus Nord CE 2 Lite 5G (CPH2381_14.0.0.3000(EX01)).
 
 # ACDB
 odm/etc/acdbdata/Audio_Parameter_Version.txt
@@ -1070,14 +1070,13 @@ odm/vendor/firmware/goodixfp.b06
 odm/vendor/firmware/goodixfp.b07
 odm/vendor/firmware/goodixfp.mdt
 
-# Graphics (Adreno firmware)
-vendor/firmware/a615_zap.b00
-vendor/firmware/a615_zap.b01
-vendor/firmware/a615_zap.b02
-vendor/firmware/a615_zap.elf
-vendor/firmware/a615_zap.mdt
-vendor/firmware/a619_gmu.bin
-vendor/firmware/a630_sqe.fw
+# Graphics (Adreno firmware) - from CPH2621_16.0.5.1301(EX01)
+vendor/firmware/a630_sqe.fw|5919ff03d5478a858a85c2c882a85b4ceea3558c
+vendor/firmware/gen6_3_25_0_zap.b00|55c1a14a5699d05f796a982448711159f8208951
+vendor/firmware/gen6_3_25_0_zap.b01|1f61d53bc43ffd4df376ed9badb90979406269ec
+vendor/firmware/gen6_3_25_0_zap.b02|4ae54047f9629f2470a5d58f3940c5eb51298b96
+vendor/firmware/gen6_3_25_0_zap.elf|4555d5f2c37081d2a7d1eae55d587327925d4d4f
+vendor/firmware/gen6_3_25_0_zap.mdt|462f0f75a50361b700c2edb4eca4ad2329b9db8d
 
 # IPA firmware
 vendor/etc/init/ipa_fws.rc
@@ -1133,4 +1132,6 @@ vendor/firmware/vpu20_4v_unsigned.mbn
 # WiFi
 odm/etc/wifi/bdwlan.bin
 odm/etc/wifi/regdb.bin
-odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini
+
+# WiFi - from CPH2621_16.0.5.1301(EX01)
+odm/vendor/etc/wifi/WCNSS_qcom_cfg.ini|1fb823b8e01c5692d8ac1508cb755376ccc93a05|bc0491b26c2e90914b2e10522cb195ae63c56b34
